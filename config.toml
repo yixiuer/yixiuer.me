@@ -3,7 +3,7 @@
 
 baseURL = "https://yixiuer.me/"
 title = "一休兒之哲學誌 — Yixiuer.me"
-languageCode = "zh-hant"
+locale = "zh-hant"
 hasCJKLanguage = true
 # 版權資訊（支援 Markdown）
 copyright = "在保留本文作者及本文鏈接的前提下，非商業用途隨意轉載分享。"
